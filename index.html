@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rust Social Hub - Learn & Share Tips</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Rust Social Hub</h1>
+</header>
+
+<main>
+  <form id="new-post-form" aria-label="Add new Rust tip">
+    <textarea id="post-text" placeholder="Share your best Rust tip or trick..." required maxlength="280" aria-required="true"></textarea>
+    <button type="submit">Post Tip</button>
+  </form>
+
+  <section id="posts-feed" aria-live="polite" aria-relevant="additions">
+    <!-- Posts will appear here -->
+  </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
